@@ -80,6 +80,9 @@
   /* featured cards */
   .cards{display:grid; gap:22px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); margin-top:28px}
   .card .photo{aspect-ratio:7/6}
+  .cards.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+  @media (max-width:960px){.cards.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){.cards.four{grid-template-columns:minmax(0,1fr)}}
   .card .pill{margin-top:16px}
   .card h4{font-size:24px; margin:8px 0 6px; line-height:1.15; font-weight:700}
   .card .photo + h4{margin-top:16px}
@@ -213,7 +216,7 @@
       <h2 class="cat-title script">Os Queridinhos da Casa</h2>
       <p class="cat-sub">Os mais pedidos do Eustáquio's</p>
 
-      <div class="cards">
+      <div class="cards four">
         <article class="card">
           <div class="photo"><img src="img/tilapia.jpg" alt="Isca de filé de tilápia com salada e molho" loading="lazy"></div>
           <span class="pill">Mais pedido</span>
@@ -234,9 +237,13 @@
           <h4>Bolinho de tilápia</h4>
           <span class="price"><sup>R$</sup>35</span> <span class="unit">· 12 un.</span>
         </article>
+        <article class="card">
+          <div class="photo"><img src="img/peixe.jpg" alt="Peixe curimatã frito com salada" loading="lazy"></div>
+          <span class="pill">Saindo da cozinha</span>
+          <h4>Peixe frito (curimatã)</h4>
+          <span class="price"><sup>R$</sup>15</span>
+        </article>
       </div>
-
-      <div class="row extra"><span class="name">Também saindo da cozinha: Peixe frito (curimatã)</span><span class="dots"></span><span class="price"><sup>R$</sup>15</span></div>
     </div>
   </section>
 
