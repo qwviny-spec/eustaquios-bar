@@ -106,6 +106,10 @@
   .grid2{display:grid; grid-template-columns:1fr 1fr; gap:0 56px}
   .grid2 > div{min-width:0}
   .extra{margin-top:30px; font-size:clamp(18px,2.4vw,22px)}
+  .addon{margin-top:30px; padding:14px 18px; border:2px dashed var(--ink); border-radius:14px; max-width:520px}
+  .addon .kicker{display:block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2)}
+  .addon .row{padding:2px 0 0}
+  .addon .row .name{max-width:none}
 
   /* price table (multi column) */
   .ptable{width:100%; border-collapse:collapse; font-size:clamp(17px,2.3vw,22px)}
@@ -274,7 +278,10 @@
         <article class="card"><h4>Caldo de feijão</h4><div class="prices"><div><small>INTEIRA</small><span class="price"><sup>R$</sup>15</span></div><div><small>MEIA</small><span class="price"><sup>R$</sup>10</span></div></div></article>
         <article class="card"><h4>Caldo misto (feijão com costela)</h4><div class="prices"><div><small>INTEIRA</small><span class="price"><sup>R$</sup>15</span></div><div><small>MEIA</small><span class="price"><sup>R$</sup>10</span></div></div></article>
       </div>
-      <div class="row extra"><span class="name">Quer mais crocância? Torresmo adicional</span><span class="dots"></span><span class="price"><sup>R$</sup>10</span></div>
+      <div class="addon">
+        <span class="kicker">Quer mais crocância?</span>
+        <div class="row"><span class="name">+ Torresmo no caldo</span><span class="dots"></span><span class="price"><sup>R$</sup>10</span></div>
+      </div>
     </div>
   </section>
 
